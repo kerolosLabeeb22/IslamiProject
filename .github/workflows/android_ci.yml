@@ -2,9 +2,9 @@ name: Android CI
 
 on:
   push:
-    branches: [ "main", "master" ]
+    branches: [ "learn_ci_cd" ]
   pull_request:
-    branches: [ "main", "master" ]
+    branches: [ "learn_ci_cd" ]
 
 jobs:
   build:
